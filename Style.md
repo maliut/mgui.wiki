@@ -14,3 +14,9 @@ Button btn1 = new Button(this, 0, 0, 100, 50, style);
 Use `Style.create(Style.PANEL)` to create style for a panel. The panel is transparent by default so it is useful to be a layer in games. We recommend using panel as an empty container and adding labels, buttons on it as background or other sprites.
 
 Note that as style is not bound to a component and Swing has its own way to show components, after you initialize a component with the style, your change to this style won't affect the component. If you need to change the style after initializing, directly use `component.setXXX(xxx)` method.
+
+List of attributes that you can edit:
+Common: opaque, background, foreground, font
+Button: borderPainted, contentAreaFilled, icon, rolloverIcon, pressedIcon
+
+Will add more if need.
