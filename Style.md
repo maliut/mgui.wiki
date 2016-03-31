@@ -16,7 +16,7 @@ Use `Style.create(Style.PANEL)` to create style for a panel. The panel is transp
 Note that as style is not bound to a component and Swing has its own way to show components, after you initialize a component with the style, your change to this style won't affect the component. If you need to change the style after initializing, directly use `component.setXXX(xxx)` method.
 
 List of attributes that you can edit:
-`Common: opaque, background, foreground, font`
-`Button: borderPainted, contentAreaFilled, icon, rolloverIcon, pressedIcon`
+* Common: opaque, background, foreground, font
+* Button: borderPainted, contentAreaFilled, icon, rolloverIcon, pressedIcon
 
 Will add more if need.
