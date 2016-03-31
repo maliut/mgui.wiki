@@ -18,6 +18,7 @@ Special note that the parameter x, y, width, height can be between 0 ~ 1. The pa
 Panel deals its components' events like the click on its button in its onXXX() functions. A typical panel may like this:
 ``` java
 class YourPanel extends Panel {
+
     public YourPanel(Frame frame) {
         super(frame);
         Button btn = new Button(this, 0, 0, 100, 50, "button");
