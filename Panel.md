@@ -15,7 +15,7 @@ YourPanel panel3 = new YourPanel(frame);
 
 Special note that the parameter x, y, width, height can be between 0 ~ 1. The parameter will then use as a proportion basing on the parent frame's size.
 
-Panel deals its components' events like the click on its button in its onXXX() functions. A typical panel may like this:
+Panel deals its components' events like the click on its button in its onXXX() functions. A typical panel may be like this:
 ``` java
 class YourPanel extends Panel {
 
